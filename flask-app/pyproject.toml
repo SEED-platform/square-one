@@ -2,7 +2,7 @@
 name = "cbl-web-tool"
 version = "0.1.0"
 description = ""
-authors = ["Devin Brady <devin.brady@nrel.gov>", "Alex Swindler <axelstudios>", "Nicholas Long <nllong>", "Roger Braun <roger.braun@nrel.gov>", "Rahman Mian <rahman.mian@nrel.gov>"]
+authors = ["Devin Brady <devin.brady@nlr.gov>", "Alex Swindler <axelstudios>", "Nicholas Long <nllong>", "Roger Braun <roger.braun@nlr.gov>", "Rahman Mian <rahman.mian@nlr.gov>"]
 readme = "README.md"
 # should probably rename utils to cbl_workflow, then place
 # the utils in that folder.
